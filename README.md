@@ -90,17 +90,6 @@ My repositories follow one habit: implement the thing from scratch, benchmark it
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=reazulzishan&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=reazulzishan&layout=compact&hide_border=true&theme=tokyonight&langs_count=8)
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 <div align="center">
