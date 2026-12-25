@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Reazul Akter Zishan: project network</title>
+<meta name="description" content="Every project I've built, connected by the tools their code shares.">
+<style>
+:root{--bg:#0c0f12;--panel:#151a1f;--line:#2a323a;--white:#f5f6f7;--grey:#9aa5b1;--amber:#ffb545}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;min-height:680px;background:var(--bg);color:var(--white);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;display:flex;flex-direction:column}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;padding:20px 24px 0}
+h1{font-size:22px;margin:0;letter-spacing:-.3px}
+a{color:var(--amber)}
+header a{margin-left:auto}
+#tools{display:flex;flex-wrap:wrap;gap:6px;padding:14px 24px}
+button{font:inherit;font-size:14px;color:var(--grey);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
+button:hover{color:var(--white)}
+button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#0c0f12}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#stage{flex:1;min-height:0;overflow-x:auto;padding:0 12px}
+svg{display:block;width:100%;min-width:680px;height:100%}
+path{fill:none;stroke:#7f93a8;transition:stroke-opacity .2s}
+path.on{stroke:var(--amber);stroke-dasharray:3 9;animation:flow .9s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-12}}
+text{fill:var(--white);font-size:15px;font-weight:600;text-anchor:middle;paint-order:stroke;stroke:var(--bg);stroke-width:5;stroke-linejoin:round}
+text.layer{fill:var(--grey);font-size:13px;font-weight:400}
+g a{cursor:pointer;transition:opacity .2s;outline:none}
+g a circle{transition:r .15s}
+g a:hover circle.dot,g a:focus-visible circle.dot{r:12}
+g a:focus-visible circle.hit{stroke:var(--amber);stroke-width:2}
+.dim{opacity:.16}
+#info{flex:none;height:142px;overflow-y:auto;padding:14px 24px;border-top:1px solid var(--line);background:var(--panel)}
+#info b{font-size:18px}
+#info p{margin:2px 0;color:var(--grey)}
+@media (max-width:600px){#tools{flex-wrap:nowrap;overflow-x:auto}#tools button{flex:none}header a{margin-left:0}}
+@media (prefers-reduced-motion:reduce){path.on{animation:none}*{transition:none!important}}
+</style>
+<header><h1>Reazul Akter Zishan, project network</h1><a href="https://github.com/reazulzishan">GitHub profile</a></header>
+<div id="tools" role="group" aria-label="Filter by tool"></div>
+<div id="stage"></div>
+<div id="info" aria-live="polite"></div>
+<script type="module">
+const g = await (await fetch('graph.json')).json(), NS = 'http://www.w3.org/2000/svg', $ = id => document.getElementById(id);
+const add = (parent, tag, attrs, text) => {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text) e.textContent = text;
+  return parent.appendChild(e);
+};
+const TOP = 34, svg = add($('stage'), 'svg', {viewBox: `0 0 840 ${g.height + TOP}`, 'aria-label': 'Project network'});
+g.layers.forEach((t, i) => add(svg, 'text', {class: 'layer', x: 105 + i * 210, y: 18}, t));
+const max = Math.max(...g.edges.map(e => e.weight)) || 1, view = add(svg, 'g', {transform: `translate(0 ${TOP})`});
+const lines = g.edges.map(e => add(view, 'path', {}));
+const dots = g.nodes.map(n => {
+  const a = add(view, 'a', {href: n.url, 'aria-label': `${n.name}: ${n.about}`});
+  add(a, 'circle', {class: 'hit', r: 26, fill: 'transparent'});
+  add(a, 'circle', {class: 'dot', r: n.live ? 9 : 7, fill: n.live ? '#ffb545' : '#f5f6f7'});
+  add(a, 'text', {y: 27}, n.name);
+  return a;
+});
+const place = () => {
+  g.nodes.forEach((n, i) => dots[i].setAttribute('transform', `translate(${n.x} ${n.y})`));
+  g.edges.forEach((e, k) => {
+    const a = g.nodes[e.from], b = g.nodes[e.to];
+    lines[k].setAttribute('d', `M${a.x} ${a.y}C${a.x + 90} ${a.y} ${b.x - 90} ${b.y} ${b.x} ${b.y}`);
+  });
+};
+
+let tool = null;
+const say = (title, ...rows) => $('info').replaceChildren(...[title, ...rows].map((t, i) => Object.assign(document.createElement(i ? 'p' : 'b'), {textContent: t})));
+function show(i = -1) {
+  const n = g.nodes[i], near = new Set([i]);
+  g.edges.forEach((e, k) => {
+    const mine = n ? (e.from === i || e.to === i) && e.shared.length > 0 : tool && e.shared.includes(tool);
+    if (mine) near.add(e.from).add(e.to);
+    lines[k].classList.toggle('on', !!mine);
+    lines[k].style.strokeOpacity = mine ? .9 : n || tool ? .05 : .13 + .5 * e.weight / max;
+    lines[k].style.strokeWidth = mine ? 1.5 + 2 * e.weight / max : .8 + 1.6 * e.weight / max;
+  });
+  dots.forEach((d, k) => d.classList.toggle('dim', n ? !near.has(k) : !!tool && !g.nodes[k].tools.includes(tool)));
+  if (n) {
+    const best = g.edges.filter(e => (e.from === i || e.to === i) && e.weight).sort((a, b) => b.weight - a.weight)[0];
+    say(n.name, n.about, 'Built with ' + n.tools.join(', '),
+      best ? `Closest neighbour: ${g.nodes[best.from === i ? best.to : best.from].name}, through ${best.shared.slice(0, 3).join(', ')}` : 'No tools shared with the next layer');
+  } else if (tool) say(tool, `Used in ${g.nodes.filter(n => n.tools.includes(tool)).length} projects`);
+  else say(`${g.nodes.length} projects`, 'Point at a dot to trace its connections, drag it to move it, click to open it. Amber dots are live products.');
+}
+
+// drag moves a dot, a plain click still follows its link
+dots.forEach((d, i) => {
+  let from = null, moved = false;
+  const at = ev => new DOMPoint(ev.clientX, ev.clientY).matrixTransform(view.getScreenCTM().inverse());
+  d.addEventListener('dragstart', ev => ev.preventDefault());
+  d.addEventListener('pointerdown', ev => { if (ev.pointerType === 'mouse' && ev.button === 0) { from = at(ev); moved = false; } });
+  addEventListener('pointermove', ev => {
+    if (!from) return;
+    const p = at(ev);
+    if (!moved && Math.hypot(p.x - from.x, p.y - from.y) < 5) return;
+    moved = true;
+    g.nodes[i].x = Math.min(800, Math.max(40, p.x));
+    g.nodes[i].y = Math.min(g.height - 30, Math.max(10, p.y));
+    place();
+  });
+  addEventListener('pointerup', () => { from = null; });
+  d.addEventListener('click', ev => { if (moved) ev.preventDefault(); moved = false; });
+  for (const t of ['pointerenter', 'focus']) d.addEventListener(t, () => show(i));
+  for (const t of ['pointerleave', 'blur']) d.addEventListener(t, () => show());
+});
+
+const uses = {};
+g.nodes.forEach(n => n.tools.forEach(t => uses[t] = (uses[t] || 0) + 1));
+Object.keys(uses).filter(t => uses[t] > 1).sort((a, b) => uses[b] - uses[a]).forEach(t => {
+  const b = Object.assign(document.createElement('button'), {textContent: `${t} ${uses[t]}`});
+  b.setAttribute('aria-pressed', 'false');
+  b.onclick = () => {
+    tool = tool === t ? null : t;
+    for (const o of $('tools').children) o.setAttribute('aria-pressed', o === b && tool !== null);
+    show();
+  };
+  $('tools').append(b);
+});
+place();
+show();
+</script>
+</html>

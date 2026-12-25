@@ -1,0 +1,1060 @@
+{
+ "layers": [
+  "Foundations",
+  "Data and ML",
+  "Deep learning",
+  "Live products"
+ ],
+ "height": 432,
+ "nodes": [
+  {
+   "repo": "Auspify-Netflix-Data-Science",
+   "name": "Netflix Data",
+   "about": "Six internship tasks on 8,790 titles",
+   "url": "https://github.com/reazulzishan/Auspify-Netflix-Data-Science",
+   "live": "",
+   "layer": 1,
+   "pushed": "2026-11-03",
+   "tools": [
+    "Matplotlib",
+    "NumPy",
+    "Plotly",
+    "Python",
+    "SciPy",
+    "Seaborn",
+    "XGBoost",
+    "pandas",
+    "scikit-learn",
+    "statsmodels"
+   ],
+   "row": 3,
+   "x": 315,
+   "y": 234
+  },
+  {
+   "repo": "CommerceGuard",
+   "name": "CommerceGuard",
+   "about": "Predicts late deliveries on about 100k real orders",
+   "url": "https://github.com/reazulzishan/CommerceGuard",
+   "live": "",
+   "layer": 1,
+   "pushed": "2026-11-19",
+   "tools": [
+    "LightGBM",
+    "NumPy",
+    "Python",
+    "SHAP",
+    "scikit-learn"
+   ],
+   "row": 0,
+   "x": 315,
+   "y": 40
+  },
+  {
+   "repo": "DataPipeline",
+   "name": "DataPipeline",
+   "about": "Raw CSV to a FastAPI service with drift checks, in 15 stages",
+   "url": "https://github.com/reazulzishan/DataPipeline",
+   "live": "",
+   "layer": 1,
+   "pushed": "2026-11-20",
+   "tools": [
+    "FastAPI",
+    "LightGBM",
+    "NumPy",
+    "Python",
+    "joblib",
+    "scikit-learn"
+   ],
+   "row": 1,
+   "x": 315,
+   "y": 112
+  },
+  {
+   "repo": "Gr.8-YSSE-Innovation_1.0",
+   "name": "SentinelAI",
+   "about": "Tells a bank helpdesk if an SMS is a scam",
+   "url": "https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0",
+   "live": "https://sentinelai-bd.onrender.com",
+   "layer": 3,
+   "pushed": "2026-12-25",
+   "tools": [
+    "FastAPI",
+    "LightGBM",
+    "Next.js",
+    "NumPy",
+    "Python",
+    "React",
+    "SQLAlchemy",
+    "TypeScript",
+    "joblib",
+    "pandas",
+    "scikit-learn"
+   ],
+   "row": 0,
+   "x": 735,
+   "y": 40
+  },
+  {
+   "repo": "Handwritten-Digit-Recognition",
+   "name": "Digit CNN",
+   "about": "99.36% on MNIST, with the learned filters drawn",
+   "url": "https://github.com/reazulzishan/Handwritten-Digit-Recognition",
+   "live": "",
+   "layer": 2,
+   "pushed": "2026-08-22",
+   "tools": [
+    "Matplotlib",
+    "NumPy",
+    "OpenCV",
+    "Python",
+    "Seaborn",
+    "TensorFlow",
+    "scikit-learn"
+   ],
+   "row": 4,
+   "x": 525,
+   "y": 324
+  },
+  {
+   "repo": "IMDB-Sentiment-Analysis-LSTM",
+   "name": "Review LSTM",
+   "about": "Bidirectional LSTM for film reviews",
+   "url": "https://github.com/reazulzishan/IMDB-Sentiment-Analysis-LSTM",
+   "live": "",
+   "layer": 2,
+   "pushed": "2026-10-24",
+   "tools": [
+    "Matplotlib",
+    "NumPy",
+    "Python",
+    "Seaborn",
+    "TensorFlow",
+    "scikit-learn"
+   ],
+   "row": 2,
+   "x": 525,
+   "y": 180
+  },
+  {
+   "repo": "Lipi",
+   "name": "Lipi",
+   "about": "5.6M-parameter Transformer, Banglish to Bangla script",
+   "url": "https://github.com/reazulzishan/Lipi",
+   "live": "",
+   "layer": 2,
+   "pushed": "2026-11-23",
+   "tools": [
+    "Matplotlib",
+    "PyTorch",
+    "Python"
+   ],
+   "row": 5,
+   "x": 525,
+   "y": 396
+  },
+  {
+   "repo": "mastering-text-vectorization",
+   "name": "Text Vectors",
+   "about": "One-hot to Word2Vec, with 3D embedding plots",
+   "url": "https://github.com/reazulzishan/mastering-text-vectorization",
+   "live": "",
+   "layer": 2,
+   "pushed": "2026-08-22",
+   "tools": [
+    "Gensim",
+    "NLTK",
+    "NumPy",
+    "Plotly",
+    "Python",
+    "pandas",
+    "scikit-learn"
+   ],
+   "row": 1,
+   "x": 525,
+   "y": 108
+  },
+  {
+   "repo": "ML-from-Zero",
+   "name": "ML from Zero",
+   "about": "A 240-day ML course with code for every lesson",
+   "url": "https://github.com/reazulzishan/ML-from-Zero",
+   "live": "",
+   "layer": 1,
+   "pushed": "2026-11-22",
+   "tools": [
+    "NumPy",
+    "Python",
+    "SciPy",
+    "pandas",
+    "scikit-learn"
+   ],
+   "row": 4,
+   "x": 315,
+   "y": 306
+  },
+  {
+   "repo": "MLModels",
+   "name": "15 ML Models",
+   "about": "Fifteen models explained on real data",
+   "url": "https://github.com/reazulzishan/MLModels",
+   "live": "",
+   "layer": 2,
+   "pushed": "2026-11-19",
+   "tools": [
+    "LightGBM",
+    "NumPy",
+    "PyTorch",
+    "Python",
+    "scikit-learn",
+    "statsmodels"
+   ],
+   "row": 0,
+   "x": 525,
+   "y": 36
+  },
+  {
+   "repo": "nothighor",
+   "name": "Nothighor",
+   "about": "Workspace for Bangladeshi law chambers (private code, opens the site)",
+   "url": "https://nothighor-web.vercel.app",
+   "live": "https://nothighor-web.vercel.app",
+   "layer": 3,
+   "pushed": "",
+   "tools": [
+    "Java",
+    "Next.js",
+    "React",
+    "TypeScript"
+   ],
+   "row": 1,
+   "x": 735,
+   "y": 112
+  },
+  {
+   "repo": "numpy-from-scratch",
+   "name": "NumPy by hand",
+   "about": "Rebuilds NumPy broadcasting from the stride trick up",
+   "url": "https://github.com/reazulzishan/numpy-from-scratch",
+   "live": "",
+   "layer": 0,
+   "pushed": "2026-08-16",
+   "tools": [
+    "NumPy",
+    "Python"
+   ],
+   "row": 3,
+   "x": 105,
+   "y": 234
+  },
+  {
+   "repo": "pahar-prohori",
+   "name": "Pahar Prohori",
+   "about": "Landslide early warning, NASA Space Apps 2026",
+   "url": "https://github.com/reazulzishan/pahar-prohori",
+   "live": "https://pahar-prohori-204-136-10-51.sslip.io",
+   "layer": 3,
+   "pushed": "2026-11-13",
+   "tools": [
+    "Expo",
+    "FastAPI",
+    "Leaflet",
+    "NumPy",
+    "Python",
+    "React",
+    "TypeScript",
+    "joblib",
+    "pandas",
+    "scikit-learn"
+   ],
+   "row": 3,
+   "x": 735,
+   "y": 234
+  },
+  {
+   "repo": "paper-crawler",
+   "name": "Paper Crawler",
+   "about": "Explains research papers in Bangla, in the browser",
+   "url": "https://github.com/reazulzishan/paper-crawler",
+   "live": "https://reazulzishan.github.io/paper-crawler/",
+   "layer": 3,
+   "pushed": "2026-11-15",
+   "tools": [
+    "JavaScript",
+    "Python"
+   ],
+   "row": 5,
+   "x": 735,
+   "y": 389
+  },
+  {
+   "repo": "Parking-Lot-Management-System-C",
+   "name": "Parking Lot",
+   "about": "Finds the nearest free spot with Dijkstra, in C",
+   "url": "https://github.com/reazulzishan/Parking-Lot-Management-System-C",
+   "live": "",
+   "layer": 0,
+   "pushed": "2026-08-22",
+   "tools": [
+    "C"
+   ],
+   "row": 1,
+   "x": 105,
+   "y": 90
+  },
+  {
+   "repo": "read-with-shanto",
+   "name": "Read with Shanto",
+   "about": "Bengali book review and digital library site",
+   "url": "https://github.com/reazulzishan/read-with-shanto",
+   "live": "",
+   "layer": 0,
+   "pushed": "2026-08-22",
+   "tools": [
+    "JavaScript"
+   ],
+   "row": 5,
+   "x": 105,
+   "y": 378
+  },
+  {
+   "repo": "ScamGuard",
+   "name": "ScamGuard",
+   "about": "Why the best lab model failed on real scam SMS",
+   "url": "https://github.com/reazulzishan/ScamGuard",
+   "live": "",
+   "layer": 2,
+   "pushed": "2026-11-19",
+   "tools": [
+    "NumPy",
+    "Python",
+    "SciPy",
+    "Transformers",
+    "scikit-learn"
+   ],
+   "row": 3,
+   "x": 525,
+   "y": 252
+  },
+  {
+   "repo": "Titanic-ML-Project",
+   "name": "Titanic",
+   "about": "First end-to-end ML pipeline, 75.8% to 81.0%",
+   "url": "https://github.com/reazulzishan/Titanic-ML-Project",
+   "live": "",
+   "layer": 1,
+   "pushed": "2026-08-22",
+   "tools": [
+    "Matplotlib",
+    "NumPy",
+    "Python",
+    "Seaborn",
+    "joblib",
+    "pandas",
+    "scikit-learn"
+   ],
+   "row": 5,
+   "x": 315,
+   "y": 389
+  },
+  {
+   "repo": "TrainLeak",
+   "name": "TrainLeak",
+   "about": "Finds data leakage in ML datasets and notebooks",
+   "url": "https://github.com/reazulzishan/TrainLeak",
+   "live": "https://reazulzishan.github.io/TrainLeak/",
+   "layer": 3,
+   "pushed": "2026-12-18",
+   "tools": [
+    "JavaScript",
+    "NumPy",
+    "PyArrow",
+    "Python",
+    "imbalanced-learn",
+    "pandas",
+    "scikit-learn"
+   ],
+   "row": 4,
+   "x": 735,
+   "y": 306
+  }
+ ],
+ "edges": [
+  {
+   "from": 0,
+   "to": 4,
+   "shared": [
+    "Seaborn",
+    "Matplotlib",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.231
+  },
+  {
+   "from": 0,
+   "to": 5,
+   "shared": [
+    "Seaborn",
+    "Matplotlib",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.304
+  },
+  {
+   "from": 0,
+   "to": 6,
+   "shared": [
+    "Matplotlib",
+    "Python"
+   ],
+   "weight": 0.148
+  },
+  {
+   "from": 0,
+   "to": 7,
+   "shared": [
+    "Plotly",
+    "pandas",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.271
+  },
+  {
+   "from": 0,
+   "to": 9,
+   "shared": [
+    "statsmodels",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.284
+  },
+  {
+   "from": 0,
+   "to": 16,
+   "shared": [
+    "SciPy",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.224
+  },
+  {
+   "from": 1,
+   "to": 4,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.024
+  },
+  {
+   "from": 1,
+   "to": 5,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.032
+  },
+  {
+   "from": 1,
+   "to": 6,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.004
+  },
+  {
+   "from": 1,
+   "to": 7,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.022
+  },
+  {
+   "from": 1,
+   "to": 9,
+   "shared": [
+    "LightGBM",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.258
+  },
+  {
+   "from": 1,
+   "to": 16,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.03
+  },
+  {
+   "from": 2,
+   "to": 4,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.026
+  },
+  {
+   "from": 2,
+   "to": 5,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.034
+  },
+  {
+   "from": 2,
+   "to": 6,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.005
+  },
+  {
+   "from": 2,
+   "to": 7,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.023
+  },
+  {
+   "from": 2,
+   "to": 9,
+   "shared": [
+    "LightGBM",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.273
+  },
+  {
+   "from": 2,
+   "to": 16,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.032
+  },
+  {
+   "from": 4,
+   "to": 3,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.014
+  },
+  {
+   "from": 4,
+   "to": 10,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 4,
+   "to": 12,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.014
+  },
+  {
+   "from": 4,
+   "to": 13,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.005
+  },
+  {
+   "from": 4,
+   "to": 18,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.018
+  },
+  {
+   "from": 5,
+   "to": 3,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.019
+  },
+  {
+   "from": 5,
+   "to": 10,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 5,
+   "to": 12,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.019
+  },
+  {
+   "from": 5,
+   "to": 13,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.006
+  },
+  {
+   "from": 5,
+   "to": 18,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.023
+  },
+  {
+   "from": 6,
+   "to": 3,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.003
+  },
+  {
+   "from": 6,
+   "to": 10,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 6,
+   "to": 12,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.003
+  },
+  {
+   "from": 6,
+   "to": 13,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.007
+  },
+  {
+   "from": 6,
+   "to": 18,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.003
+  },
+  {
+   "from": 7,
+   "to": 3,
+   "shared": [
+    "pandas",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.059
+  },
+  {
+   "from": 7,
+   "to": 10,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 7,
+   "to": 12,
+   "shared": [
+    "pandas",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.06
+  },
+  {
+   "from": 7,
+   "to": 13,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.004
+  },
+  {
+   "from": 7,
+   "to": 18,
+   "shared": [
+    "pandas",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.073
+  },
+  {
+   "from": 8,
+   "to": 4,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.035
+  },
+  {
+   "from": 8,
+   "to": 5,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.046
+  },
+  {
+   "from": 8,
+   "to": 6,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.006
+  },
+  {
+   "from": 8,
+   "to": 7,
+   "shared": [
+    "pandas",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.144
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.04
+  },
+  {
+   "from": 8,
+   "to": 16,
+   "shared": [
+    "SciPy",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.518
+  },
+  {
+   "from": 9,
+   "to": 3,
+   "shared": [
+    "LightGBM",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.152
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 9,
+   "to": 12,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.017
+  },
+  {
+   "from": 9,
+   "to": 13,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.005
+  },
+  {
+   "from": 9,
+   "to": 18,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.02
+  },
+  {
+   "from": 11,
+   "to": 0,
+   "shared": [
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.075
+  },
+  {
+   "from": 11,
+   "to": 1,
+   "shared": [
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.121
+  },
+  {
+   "from": 11,
+   "to": 2,
+   "shared": [
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.128
+  },
+  {
+   "from": 11,
+   "to": 8,
+   "shared": [
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.173
+  },
+  {
+   "from": 11,
+   "to": 17,
+   "shared": [
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.131
+  },
+  {
+   "from": 14,
+   "to": 0,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 14,
+   "to": 1,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 14,
+   "to": 2,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 14,
+   "to": 8,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 14,
+   "to": 17,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 15,
+   "to": 0,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 15,
+   "to": 1,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 15,
+   "to": 2,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 15,
+   "to": 8,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 15,
+   "to": 17,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 16,
+   "to": 3,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.018
+  },
+  {
+   "from": 16,
+   "to": 10,
+   "shared": [],
+   "weight": 0.0
+  },
+  {
+   "from": 16,
+   "to": 12,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.018
+  },
+  {
+   "from": 16,
+   "to": 13,
+   "shared": [
+    "Python"
+   ],
+   "weight": 0.006
+  },
+  {
+   "from": 16,
+   "to": 18,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.022
+  },
+  {
+   "from": 17,
+   "to": 4,
+   "shared": [
+    "Seaborn",
+    "Matplotlib",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.404
+  },
+  {
+   "from": 17,
+   "to": 5,
+   "shared": [
+    "Seaborn",
+    "Matplotlib",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.533
+  },
+  {
+   "from": 17,
+   "to": 6,
+   "shared": [
+    "Matplotlib",
+    "Python"
+   ],
+   "weight": 0.26
+  },
+  {
+   "from": 17,
+   "to": 7,
+   "shared": [
+    "pandas",
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.109
+  },
+  {
+   "from": 17,
+   "to": 9,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.031
+  },
+  {
+   "from": 17,
+   "to": 16,
+   "shared": [
+    "scikit-learn",
+    "NumPy",
+    "Python"
+   ],
+   "weight": 0.033
+  }
+ ]
+}

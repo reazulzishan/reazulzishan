@@ -1,103 +1,59 @@
-<img src="banner.png" alt="Reazul Akter Zishan — Deep Learning · Computer Vision · Explainable AI" width="100%" />
+<a href="https://zishan-portfolio-me.netlify.app"><img src="assets/hero.svg" width="100%" alt="Reazul Akter Zishan. I build AI products end to end: the model, the API and the app. Team leader, NASA Space Apps 2026. CSE, Daffodil International University, Dhaka. Screens from Pahar Prohori, Nothighor, SentinelAI, TrainLeak and Paper Crawler."></a>
 
-<div align="center">
+I'm a computer science undergraduate in Dhaka with five AI and web products live. **Open to internships and junior roles in ML, data science and full-stack AI**, in Dhaka or remote.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zishan-portfolio-me.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reazul-zishan)
-[![Profile Views](https://komarev.com/ghpvc/?username=reazulzishan&style=for-the-badge&color=0A66C2)](https://github.com/reazulzishan)
+[Portfolio](https://zishan-portfolio-me.netlify.app) | [LinkedIn](https://www.linkedin.com/in/reazul-zishan) | [YouTube, CS Funda](https://www.youtube.com/@csfunda.official)
 
-</div>
+## My repositories, as a network
 
-## 👋 Hi there
+Every dot is a project. **Click one to open it.** Amber dots are live products. A stronger line means two projects share more of the same tools, measured from the code itself.
 
-I'm **Reazul Akter Zishan**, a Computer Science and Engineering undergraduate at **Daffodil International University**, Dhaka. I build deep learning systems — and then take them apart to understand why they work.
+<!-- network -->
+<p><a href="https://github.com/reazulzishan/Parking-Lot-Management-System-C" title="Parking Lot: Finds the nearest free spot with Dijkstra, in C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-0-dark.svg"><img src="assets/network/0-0-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/CommerceGuard" title="CommerceGuard: Predicts late deliveries on about 100k real orders"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-1-dark.svg"><img src="assets/network/0-1-light.svg" width="25%" align="top" alt="CommerceGuard"></picture></a><a href="https://github.com/reazulzishan/MLModels" title="15 ML Models: Fifteen models explained on real data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-2-dark.svg"><img src="assets/network/0-2-light.svg" width="25%" align="top" alt="15 ML Models"></picture></a><a href="https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0" title="SentinelAI: Tells a bank helpdesk if an SMS is a scam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-3-dark.svg"><img src="assets/network/0-3-light.svg" width="25%" align="top" alt="SentinelAI"></picture></a><a href="https://github.com/reazulzishan/Parking-Lot-Management-System-C" title="Parking Lot: Finds the nearest free spot with Dijkstra, in C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-0-dark.svg"><img src="assets/network/1-0-light.svg" width="25%" align="top" alt="Parking Lot"></picture></a><a href="https://github.com/reazulzishan/DataPipeline" title="DataPipeline: Raw CSV to a FastAPI service with drift checks, in 15 stages"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-1-dark.svg"><img src="assets/network/1-1-light.svg" width="25%" align="top" alt="DataPipeline"></picture></a><a href="https://github.com/reazulzishan/mastering-text-vectorization" title="Text Vectors: One-hot to Word2Vec, with 3D embedding plots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-2-dark.svg"><img src="assets/network/1-2-light.svg" width="25%" align="top" alt="Text Vectors"></picture></a><a href="https://nothighor-web.vercel.app" title="Nothighor: Workspace for Bangladeshi law chambers (private code, opens the site)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-3-dark.svg"><img src="assets/network/1-3-light.svg" width="25%" align="top" alt="Nothighor"></picture></a><a href="https://github.com/reazulzishan/numpy-from-scratch" title="NumPy by hand: Rebuilds NumPy broadcasting from the stride trick up"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-0-dark.svg"><img src="assets/network/2-0-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/Auspify-Netflix-Data-Science" title="Netflix Data: Six internship tasks on 8,790 titles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-1-dark.svg"><img src="assets/network/2-1-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/IMDB-Sentiment-Analysis-LSTM" title="Review LSTM: Bidirectional LSTM for film reviews"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-2-dark.svg"><img src="assets/network/2-2-light.svg" width="25%" align="top" alt="Review LSTM"></picture></a><a href="https://github.com/reazulzishan/pahar-prohori" title="Pahar Prohori: Landslide early warning, NASA Space Apps 2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-3-dark.svg"><img src="assets/network/2-3-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/numpy-from-scratch" title="NumPy by hand: Rebuilds NumPy broadcasting from the stride trick up"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-0-dark.svg"><img src="assets/network/3-0-light.svg" width="25%" align="top" alt="NumPy by hand"></picture></a><a href="https://github.com/reazulzishan/Auspify-Netflix-Data-Science" title="Netflix Data: Six internship tasks on 8,790 titles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-1-dark.svg"><img src="assets/network/3-1-light.svg" width="25%" align="top" alt="Netflix Data"></picture></a><a href="https://github.com/reazulzishan/ScamGuard" title="ScamGuard: Why the best lab model failed on real scam SMS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-2-dark.svg"><img src="assets/network/3-2-light.svg" width="25%" align="top" alt="ScamGuard"></picture></a><a href="https://github.com/reazulzishan/pahar-prohori" title="Pahar Prohori: Landslide early warning, NASA Space Apps 2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-3-dark.svg"><img src="assets/network/3-3-light.svg" width="25%" align="top" alt="Pahar Prohori"></picture></a><a href="https://github.com/reazulzishan/read-with-shanto" title="Read with Shanto: Bengali book review and digital library site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-0-dark.svg"><img src="assets/network/4-0-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/ML-from-Zero" title="ML from Zero: A 240-day ML course with code for every lesson"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-1-dark.svg"><img src="assets/network/4-1-light.svg" width="25%" align="top" alt="ML from Zero"></picture></a><a href="https://github.com/reazulzishan/Handwritten-Digit-Recognition" title="Digit CNN: 99.36% on MNIST, with the learned filters drawn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-2-dark.svg"><img src="assets/network/4-2-light.svg" width="25%" align="top" alt="Digit CNN"></picture></a><a href="https://github.com/reazulzishan/TrainLeak" title="TrainLeak: Finds data leakage in ML datasets and notebooks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-3-dark.svg"><img src="assets/network/4-3-light.svg" width="25%" align="top" alt="TrainLeak"></picture></a><a href="https://github.com/reazulzishan/read-with-shanto" title="Read with Shanto: Bengali book review and digital library site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-0-dark.svg"><img src="assets/network/5-0-light.svg" width="25%" align="top" alt="Read with Shanto"></picture></a><a href="https://github.com/reazulzishan/Titanic-ML-Project" title="Titanic: First end-to-end ML pipeline, 75.8% to 81.0%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-1-dark.svg"><img src="assets/network/5-1-light.svg" width="25%" align="top" alt="Titanic"></picture></a><a href="https://github.com/reazulzishan/Lipi" title="Lipi: 5.6M-parameter Transformer, Banglish to Bangla script"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-2-dark.svg"><img src="assets/network/5-2-light.svg" width="25%" align="top" alt="Lipi"></picture></a><a href="https://github.com/reazulzishan/paper-crawler" title="Paper Crawler: Explains research papers in Bangla, in the browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-3-dark.svg"><img src="assets/network/5-3-light.svg" width="25%" align="top" alt="Paper Crawler"></picture></a></p>
+<!-- /network -->
 
-My repositories follow one habit: implement the thing from scratch, benchmark it against a real baseline, and write down exactly what broke along the way. I'd rather ship one project that explains itself than ten that don't.
+[Open the interactive version](https://reazulzishan.github.io/reazulzishan/) to trace connections and filter by tool, or see [how it's computed](network.py).
 
----
+## Live products
 
-## 🎯 Expertise
+<table>
+<tr>
+<td valign="top" width="40%"><a href="https://pahar-prohori-204-136-10-51.sslip.io"><img src="assets/shots/pahar-prohori.webp" width="330" alt="Live risk map of six hills in the Chittagong Hill Tracts"></a></td>
+<td valign="top" width="60%"><b>Pahar Prohori</b><br>Landslide early warning. It raises an alarm only when ground sensors and NASA NISAR radar features agree. Research prototype on stored NISAR values.<br><br><b>Role:</b> team leader of six, NASA Space Apps 2026<br><b>Stack:</b> scikit-learn, FastAPI, Expo, Docker<br><a href="https://pahar-prohori-204-136-10-51.sslip.io">Live demo</a> | <a href="https://github.com/reazulzishan/pahar-prohori">Code</a></td>
+</tr>
+<tr>
+<td valign="top" width="40%"><a href="https://nothighor-web.vercel.app"><img src="assets/shots/nothighor.webp" width="330" alt="Nothighor home page"></a></td>
+<td valign="top" width="60%"><b>Nothighor</b><br>A bilingual workspace for Bangladeshi law chambers: cases, hearings, documents and clients. Postgres row-level security keeps each chamber apart.<br><br><b>Role:</b> sole developer<br><b>Stack:</b> Next.js, TypeScript, Spring Boot, Supabase<br><a href="https://nothighor-web.vercel.app">Live site</a> | private code</td>
+</tr>
+<tr>
+<td valign="top" width="40%"><a href="https://sentinelai-bd.onrender.com"><img src="assets/shots/sentinelai.webp" width="330" alt="SentinelAI home page"></a></td>
+<td valign="top" width="60%"><b>SentinelAI</b><br>Tells a bank helpdesk if an SMS is a scam, and why. Warned on 70 of 72 scams in the held-out test, with 3.8% false alarms.<br><br><b>Role:</b> models, evaluation, accounts and deployment, in a team<br><b>Stack:</b> Next.js, FastAPI, PostgreSQL, GitHub Actions<br><a href="https://sentinelai-bd.onrender.com">Live site</a> (wakes in about a minute) | <a href="https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0">Code</a></td>
+</tr>
+<tr>
+<td valign="top" width="40%"><a href="https://reazulzishan.github.io/TrainLeak/"><img src="assets/shots/trainleak.webp" width="330" alt="A TrainLeak report with three leaks found"></a></td>
+<td valign="top" width="60%"><b>TrainLeak</b><br>Finds data leakage in ML datasets and notebooks, with the code to fix it. Found 93 leaked messages in a public dataset where a manual check had found 81.<br><br><b>Role:</b> sole developer<br><b>Stack:</b> Python package, CLI, browser app, 39 tests in CI<br><a href="https://reazulzishan.github.io/TrainLeak/">Open the app</a> | <a href="https://github.com/reazulzishan/TrainLeak">Code</a></td>
+</tr>
+<tr>
+<td valign="top" width="40%"><a href="https://reazulzishan.github.io/paper-crawler/"><img src="assets/shots/paper-crawler.webp" width="330" alt="Paper Crawler reading Attention Is All You Need"></a></td>
+<td valign="top" width="60%"><b>Paper Crawler</b><br>Explains any arXiv paper in Bangla, section by section. Code, not the AI, checks each quote and number against the paper.<br><br><b>Role:</b> sole developer<br><b>Stack:</b> JavaScript, WebLLM, Chrome extension<br><a href="https://reazulzishan.github.io/paper-crawler/">Open the app</a> | <a href="https://github.com/reazulzishan/paper-crawler">Code</a></td>
+</tr>
+</table>
 
-**Deep learning and computer vision** are where I spend most of my time. I've built convolutional networks that reach 99.36% on MNIST with augmentation, and gone a step further by visualising their internal feature maps — because a number on a test set tells you a model works, not *why*. That question is what pulls me toward **Explainable AI** and **medical imaging**, which is the direction my research is now heading.
+## Model results
 
-**Natural language processing** came next. I worked through text representation end to end — one-hot encoding, bag-of-words, n-grams, TF-IDF, and finally Word2Vec with both CBOW and skip-gram — then built a bidirectional LSTM that reads reviews in both directions to catch context and sarcasm a standard RNN misses.
+<p align="center">
+<a href="https://github.com/reazulzishan/Lipi/blob/main/REPORT.md"><img src="assets/lipi.svg" width="412" alt="Lipi: character error rate 0.188, against 0.278 for Avro phonetic, on 6,523 unseen sentences"></a>
+<a href="https://github.com/reazulzishan/ScamGuard/blob/main/REPORT.md"><img src="assets/scamguard.svg" width="412" alt="ScamGuard, PR-AUC from lab to real messages: XLM-RoBERTa 0.999 to 0.854, Qwen2.5-3B 0.881 to 0.957"></a>
+</p>
 
-**Fundamentals matter to me more than frameworks.** I reimplemented NumPy's broadcasting by hand — the shape-compatibility rules, the `stride = 0` memory trick — and benchmarked it at 47.6× faster than the equivalent Python loop. Knowing what `a + b` actually costs changes how you write everything above it.
+[Lipi](https://github.com/reazulzishan/Lipi) is a 5.6M-parameter Transformer I trained from scratch on a laptop to turn Banglish into Bangla script. [ScamGuard](https://github.com/reazulzishan/ScamGuard) is a study of why a model with a near-perfect lab score failed on real messages: it had learned that a link means a scam.
 
-**Beyond the notebook**, I work with embedded AI: real-time face detection on an ESP32-CAM, and sensor-driven hardware prototypes. I'm currently co-authoring a manuscript on **energy-aware AI and edge computing** for an Elsevier special issue.
+## Research and recognition
 
----
+- Team leader, Orbit2Slope, NASA Space Apps Challenge 2026
+- Finalist, AI Innovation Hackathon 2026, Daffodil International University and World AI Alliance
+- Cleared the Ideathon round, Needle Innovation Challenge 2026, with EcoThread
+- Researching how to compress vision transformers for brain MRI classification on small devices
+- Co-authoring a manuscript on energy-aware AI and edge computing for an Elsevier special issue
 
-## 🧰 Tech Stack
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge&logo=python&logoColor=white)
-![Gensim](https://img.shields.io/badge/Gensim-4B8BBE?style=for-the-badge&logo=python&logoColor=white)
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-
-</div>
-
----
-
-## 📌 Featured Projects
-
-| Project | What it does | Result |
-|---|---|---|
-| **[numpy-from-scratch](https://github.com/reazulzishan/numpy-from-scratch)** | Reimplemented NumPy broadcasting by hand — shape rules, the `stride=0` trick, zero copying | **47.6× faster** than a pure-Python loop on 1M float64 elements, verified against NumPy across 4 shape combinations |
-| **[Handwritten-Digit-Recognition](https://github.com/reazulzishan/Handwritten-Digit-Recognition)** | Deep CNN on MNIST with augmentation, plus feature-map visualisation of what the filters learn | **99.36%** test accuracy, against 97.9% for a plain ANN |
-| **[IMDB-Sentiment-Analysis-LSTM](https://github.com/reazulzishan/IMDB-Sentiment-Analysis-LSTM)** | Bidirectional LSTM reading reviews in both directions to catch context and sarcasm | **~85%** validation accuracy on 25,000 unseen reviews |
-| **[mastering-text-vectorization](https://github.com/reazulzishan/mastering-text-vectorization)** | Every step from one-hot encoding to Word2Vec, with 3D PCA embedding plots | Semantic clustering demonstrated on a real corpus |
-| **[Titanic-ML-Project](https://github.com/reazulzishan/Titanic-ML-Project)** | First end-to-end ML pipeline — cleaning, EDA, title extraction from passenger names | **81.01%** with Random Forest + feature engineering, from a 75.84% baseline |
-
-> Each project is one step in a long-run plan: **Data Science → Machine Learning → Deep Learning → Explainable AI → Agentic AI.**
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-| | |
-|---|---|
-| 🥇 **Finalist** | AI Innovation Hackathon 2026 — Daffodil International University × World AI Alliance *(project: Clusterforge)* |
-| 🚀 **Round 2** | Let's Start Bangladesh, Season 01 — University of Dhaka |
-| ⚛️ **Participant** | Innovation for Nuclear (I4N) × INNOVENTURE Bangladesh 2026 |
-| 🌿 **Showcased** | SciBlitz 2.0, IEEE CUET Student Branch — *AgriPod 360*, a palm-sized farm advisor that sees, waters and speaks |
-| 📄 **In progress** | Manuscript on energy-aware AI and edge computing for an Elsevier special issue |
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reazul-zishan)
-[![Portfolio](https://img.shields.io/badge/Portfolio-14B8A6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zishan-portfolio-me.netlify.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/reazulzishan)
-
-**Open to research collaborations and internships** in computer vision, medical imaging and edge AI — Dhaka, remote or hybrid.
-
-</div>
+**Languages:** Python, TypeScript, JavaScript, Java, C, SQL. **ML:** PyTorch, TensorFlow, scikit-learn, LightGBM, Hugging Face. **Product:** Next.js, FastAPI, Spring Boot, PostgreSQL, Docker, GitHub Actions.
