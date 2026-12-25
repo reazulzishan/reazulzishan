@@ -6,29 +6,29 @@
 <title>Reazul Akter Zishan: project network</title>
 <meta name="description" content="Every project I've built, connected by the tools their code shares.">
 <style>
-:root{--bg:#0c0f12;--panel:#151a1f;--line:#2a323a;--white:#f5f6f7;--grey:#9aa5b1;--amber:#ffb545}
+:root{--bg:#0a1328;--panel:#0f1b38;--line:#26334d;--white:#f0f5fc;--grey:#9aabc4;--accent:#5ba0ff}
 *{box-sizing:border-box}
 body{margin:0;height:100dvh;min-height:680px;background:var(--bg);color:var(--white);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;display:flex;flex-direction:column}
 header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:baseline;padding:20px 24px 0}
 h1{font-size:22px;margin:0;letter-spacing:-.3px}
-a{color:var(--amber)}
+a{color:var(--accent)}
 header a{margin-left:auto}
 #tools{display:flex;flex-wrap:wrap;gap:6px;padding:14px 24px}
 button{font:inherit;font-size:14px;color:var(--grey);background:none;border:1px solid var(--line);border-radius:6px;padding:4px 10px;cursor:pointer}
 button:hover{color:var(--white)}
-button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#0c0f12}
-:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#0a1328}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 #stage{flex:1;min-height:0;overflow-x:auto;padding:0 12px}
 svg{display:block;width:100%;min-width:680px;height:100%}
-path{fill:none;stroke:#7f93a8;transition:stroke-opacity .2s}
-path.on{stroke:var(--amber);stroke-dasharray:3 9;animation:flow .9s linear infinite}
+path{fill:none;stroke:#7ba4dd;transition:stroke-opacity .2s}
+path.on{stroke:var(--accent);stroke-dasharray:3 9;animation:flow .9s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-12}}
 text{fill:var(--white);font-size:15px;font-weight:600;text-anchor:middle;paint-order:stroke;stroke:var(--bg);stroke-width:5;stroke-linejoin:round}
 text.layer{fill:var(--grey);font-size:13px;font-weight:400}
 g a{cursor:pointer;transition:opacity .2s;outline:none}
 g a circle{transition:r .15s}
 g a:hover circle.dot,g a:focus-visible circle.dot{r:12}
-g a:focus-visible circle.hit{stroke:var(--amber);stroke-width:2}
+g a:focus-visible circle.hit{stroke:var(--accent);stroke-width:2}
 .dim{opacity:.16}
 #info{flex:none;height:142px;overflow-y:auto;padding:14px 24px;border-top:1px solid var(--line);background:var(--panel)}
 #info b{font-size:18px}
@@ -55,7 +55,7 @@ const lines = g.edges.map(e => add(view, 'path', {}));
 const dots = g.nodes.map(n => {
   const a = add(view, 'a', {href: n.url, 'aria-label': `${n.name}: ${n.about}`});
   add(a, 'circle', {class: 'hit', r: 26, fill: 'transparent'});
-  add(a, 'circle', {class: 'dot', r: n.live ? 9 : 7, fill: n.live ? '#ffb545' : '#f5f6f7'});
+  add(a, 'circle', {class: 'dot', r: n.live ? 9 : 7, fill: n.live ? '#5ba0ff' : '#c9dcf8'});
   add(a, 'text', {y: 27}, n.name);
   return a;
 });
@@ -84,7 +84,7 @@ function show(i = -1) {
     say(n.name, n.about, 'Built with ' + n.tools.join(', '),
       best ? `Closest neighbour: ${g.nodes[best.from === i ? best.to : best.from].name}, through ${best.shared.slice(0, 3).join(', ')}` : 'No tools shared with the next layer');
   } else if (tool) say(tool, `Used in ${g.nodes.filter(n => n.tools.includes(tool)).length} projects`);
-  else say(`${g.nodes.length} projects`, 'Point at a dot to trace its connections, drag it to move it, click to open it. Amber dots are live products.');
+  else say(`${g.nodes.length} projects`, 'Point at a dot to trace its connections, drag it to move it, click to open it. Blue dots are live products.');
 }
 
 // drag moves a dot, a plain click still follows its link

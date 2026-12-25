@@ -1,59 +1,55 @@
-<a href="https://zishan-portfolio-me.netlify.app"><img src="assets/hero.svg" width="100%" alt="Reazul Akter Zishan. I build AI products end to end: the model, the API and the app. Team leader, NASA Space Apps 2026. CSE, Daffodil International University, Dhaka. Screens from Pahar Prohori, Nothighor, SentinelAI, TrainLeak and Paper Crawler."></a>
+<picture><source media="(max-width: 600px)" srcset="assets/header-phone.webp"><img src="assets/header.webp" width="846" alt="Reazul Akter Zishan. AI and web products, from the model to the app. 5 live products, 2 teams led, NASA Space Apps 2026, finalist at the AI Innovation Hackathon."></picture>
 
-I'm a computer science undergraduate in Dhaka with five AI and web products live. **Open to internships and junior roles in ML, data science and full-stack AI**, in Dhaka or remote.
+Computer science undergraduate at Daffodil International University, Dhaka. I train the models, write the APIs and ship the apps. **Open to internships and junior roles** in ML, data science and full-stack AI, in Dhaka or remote.
 
-[Portfolio](https://zishan-portfolio-me.netlify.app) | [LinkedIn](https://www.linkedin.com/in/reazul-zishan) | [YouTube, CS Funda](https://www.youtube.com/@csfunda.official)
+<p>
+<a href="https://zishan-portfolio-me.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/portfolio-dark.webp"><img src="assets/buttons/portfolio-light.webp" width="98" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/reazul-zishan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/linkedin-dark.webp"><img src="assets/buttons/linkedin-light.webp" width="98" alt="LinkedIn"></picture></a>
+<a href="https://www.youtube.com/@csfunda.official"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/youtube-dark.webp"><img src="assets/buttons/youtube-light.webp" width="98" alt="YouTube"></picture></a>
+</p>
 
-## My repositories, as a network
+## Featured projects
 
-Every dot is a project. **Click one to open it.** Amber dots are live products. A stronger line means two projects share more of the same tools, measured from the code itself.
+<p>
+<a href="https://github.com/reazulzishan/pahar-prohori"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/pahar-prohori-dark.webp"><img src="assets/cards/pahar-prohori-light.webp" width="420" alt="Pahar Prohori: landslide early-warning prototype. Team leader, NASA Space Apps 2026"></picture></a>
+<a href="https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sentinelai-dark.webp"><img src="assets/cards/sentinelai-light.webp" width="420" alt="SentinelAI: flags scam SMS and explains why. Team leader"></picture></a>
+<a href="https://nothighor-web.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/nothighor-dark.webp"><img src="assets/cards/nothighor-light.webp" width="420" alt="Nothighor: the case register for Bangladeshi law chambers. Sole developer"></picture></a>
+<a href="https://github.com/reazulzishan/TrainLeak"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/trainleak-dark.webp"><img src="assets/cards/trainleak-light.webp" width="420" alt="TrainLeak: finds data leakage in ML datasets and notebooks. Sole developer"></picture></a>
+<a href="https://github.com/reazulzishan/paper-crawler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/paper-crawler-dark.webp"><img src="assets/cards/paper-crawler-light.webp" width="420" alt="Paper Crawler: explains arXiv papers in Bangla. Sole developer"></picture></a>
+<a href="https://github.com/reazulzishan/Lipi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/lipi-dark.webp"><img src="assets/cards/lipi-light.webp" width="420" alt="Lipi: a 5.6M-parameter Transformer that turns Banglish into Bangla script"></picture></a>
+</p>
+
+Try them live: [Pahar Prohori](https://pahar-prohori-204-136-10-51.sslip.io) · [SentinelAI](https://sentinelai-bd.onrender.com) (takes a minute to wake) · [Nothighor](https://nothighor-web.vercel.app) · [TrainLeak](https://reazulzishan.github.io/TrainLeak/) · [Paper Crawler](https://reazulzishan.github.io/paper-crawler/)
+
+## Models and data
+
+<p>
+<a href="https://github.com/reazulzishan/ScamGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/scamguard-dark.webp"><img src="assets/cards/scamguard-light.webp" width="420" alt="ScamGuard: why the best lab model lost on real scam messages"></picture></a>
+<a href="https://github.com/reazulzishan/DataPipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/datapipeline-dark.webp"><img src="assets/cards/datapipeline-light.webp" width="420" alt="DataPipeline: from a raw CSV to a price API with drift checks"></picture></a>
+<a href="https://github.com/reazulzishan/CommerceGuard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/commerceguard-dark.webp"><img src="assets/cards/commerceguard-light.webp" width="420" alt="CommerceGuard: predicts which online orders will arrive late"></picture></a>
+<a href="https://github.com/reazulzishan/MLModels"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/mlmodels-dark.webp"><img src="assets/cards/mlmodels-light.webp" width="420" alt="15 ML Models: how each one works and when to use it"></picture></a>
+</p>
+
+## Skills
+
+<table>
+<tr><td>Machine learning</td><td>PyTorch, TensorFlow, scikit-learn, LightGBM, Hugging Face</td></tr>
+<tr><td>Product</td><td>Next.js, FastAPI, Spring Boot, PostgreSQL, Docker, GitHub Actions</td></tr>
+<tr><td>Languages</td><td>Python, TypeScript, JavaScript, Java, C, SQL</td></tr>
+</table>
+
+## How it all connects
+
+Every dot is a repository, and clicking one opens it. A stronger line means two projects share more of the same tools. [Explore the interactive version](https://reazulzishan.github.io/reazulzishan/).
 
 <!-- network -->
 <p><a href="https://github.com/reazulzishan/Parking-Lot-Management-System-C" title="Parking Lot: Finds the nearest free spot with Dijkstra, in C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-0-dark.svg"><img src="assets/network/0-0-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/CommerceGuard" title="CommerceGuard: Predicts late deliveries on about 100k real orders"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-1-dark.svg"><img src="assets/network/0-1-light.svg" width="25%" align="top" alt="CommerceGuard"></picture></a><a href="https://github.com/reazulzishan/MLModels" title="15 ML Models: Fifteen models explained on real data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-2-dark.svg"><img src="assets/network/0-2-light.svg" width="25%" align="top" alt="15 ML Models"></picture></a><a href="https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0" title="SentinelAI: Tells a bank helpdesk if an SMS is a scam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/0-3-dark.svg"><img src="assets/network/0-3-light.svg" width="25%" align="top" alt="SentinelAI"></picture></a><a href="https://github.com/reazulzishan/Parking-Lot-Management-System-C" title="Parking Lot: Finds the nearest free spot with Dijkstra, in C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-0-dark.svg"><img src="assets/network/1-0-light.svg" width="25%" align="top" alt="Parking Lot"></picture></a><a href="https://github.com/reazulzishan/DataPipeline" title="DataPipeline: Raw CSV to a FastAPI service with drift checks, in 15 stages"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-1-dark.svg"><img src="assets/network/1-1-light.svg" width="25%" align="top" alt="DataPipeline"></picture></a><a href="https://github.com/reazulzishan/mastering-text-vectorization" title="Text Vectors: One-hot to Word2Vec, with 3D embedding plots"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-2-dark.svg"><img src="assets/network/1-2-light.svg" width="25%" align="top" alt="Text Vectors"></picture></a><a href="https://nothighor-web.vercel.app" title="Nothighor: Workspace for Bangladeshi law chambers (private code, opens the site)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/1-3-dark.svg"><img src="assets/network/1-3-light.svg" width="25%" align="top" alt="Nothighor"></picture></a><a href="https://github.com/reazulzishan/numpy-from-scratch" title="NumPy by hand: Rebuilds NumPy broadcasting from the stride trick up"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-0-dark.svg"><img src="assets/network/2-0-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/Auspify-Netflix-Data-Science" title="Netflix Data: Six internship tasks on 8,790 titles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-1-dark.svg"><img src="assets/network/2-1-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/IMDB-Sentiment-Analysis-LSTM" title="Review LSTM: Bidirectional LSTM for film reviews"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-2-dark.svg"><img src="assets/network/2-2-light.svg" width="25%" align="top" alt="Review LSTM"></picture></a><a href="https://github.com/reazulzishan/pahar-prohori" title="Pahar Prohori: Landslide early warning, NASA Space Apps 2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/2-3-dark.svg"><img src="assets/network/2-3-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/numpy-from-scratch" title="NumPy by hand: Rebuilds NumPy broadcasting from the stride trick up"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-0-dark.svg"><img src="assets/network/3-0-light.svg" width="25%" align="top" alt="NumPy by hand"></picture></a><a href="https://github.com/reazulzishan/Auspify-Netflix-Data-Science" title="Netflix Data: Six internship tasks on 8,790 titles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-1-dark.svg"><img src="assets/network/3-1-light.svg" width="25%" align="top" alt="Netflix Data"></picture></a><a href="https://github.com/reazulzishan/ScamGuard" title="ScamGuard: Why the best lab model failed on real scam SMS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-2-dark.svg"><img src="assets/network/3-2-light.svg" width="25%" align="top" alt="ScamGuard"></picture></a><a href="https://github.com/reazulzishan/pahar-prohori" title="Pahar Prohori: Landslide early warning, NASA Space Apps 2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/3-3-dark.svg"><img src="assets/network/3-3-light.svg" width="25%" align="top" alt="Pahar Prohori"></picture></a><a href="https://github.com/reazulzishan/read-with-shanto" title="Read with Shanto: Bengali book review and digital library site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-0-dark.svg"><img src="assets/network/4-0-light.svg" width="25%" align="top" alt=""></picture></a><a href="https://github.com/reazulzishan/ML-from-Zero" title="ML from Zero: A 240-day ML course with code for every lesson"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-1-dark.svg"><img src="assets/network/4-1-light.svg" width="25%" align="top" alt="ML from Zero"></picture></a><a href="https://github.com/reazulzishan/Handwritten-Digit-Recognition" title="Digit CNN: 99.36% on MNIST, with the learned filters drawn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-2-dark.svg"><img src="assets/network/4-2-light.svg" width="25%" align="top" alt="Digit CNN"></picture></a><a href="https://github.com/reazulzishan/TrainLeak" title="TrainLeak: Finds data leakage in ML datasets and notebooks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/4-3-dark.svg"><img src="assets/network/4-3-light.svg" width="25%" align="top" alt="TrainLeak"></picture></a><a href="https://github.com/reazulzishan/read-with-shanto" title="Read with Shanto: Bengali book review and digital library site"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-0-dark.svg"><img src="assets/network/5-0-light.svg" width="25%" align="top" alt="Read with Shanto"></picture></a><a href="https://github.com/reazulzishan/Titanic-ML-Project" title="Titanic: First end-to-end ML pipeline, 75.8% to 81.0%"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-1-dark.svg"><img src="assets/network/5-1-light.svg" width="25%" align="top" alt="Titanic"></picture></a><a href="https://github.com/reazulzishan/Lipi" title="Lipi: 5.6M-parameter Transformer, Banglish to Bangla script"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-2-dark.svg"><img src="assets/network/5-2-light.svg" width="25%" align="top" alt="Lipi"></picture></a><a href="https://github.com/reazulzishan/paper-crawler" title="Paper Crawler: Explains research papers in Bangla, in the browser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/network/5-3-dark.svg"><img src="assets/network/5-3-light.svg" width="25%" align="top" alt="Paper Crawler"></picture></a></p>
 <!-- /network -->
 
-[Open the interactive version](https://reazulzishan.github.io/reazulzishan/) to trace connections and filter by tool, or see [how it's computed](network.py).
-
-## Live products
-
-<table>
-<tr>
-<td valign="top" width="40%"><a href="https://pahar-prohori-204-136-10-51.sslip.io"><img src="assets/shots/pahar-prohori.webp" width="330" alt="Live risk map of six hills in the Chittagong Hill Tracts"></a></td>
-<td valign="top" width="60%"><b>Pahar Prohori</b><br>Landslide early warning. It raises an alarm only when ground sensors and NASA NISAR radar features agree. Research prototype on stored NISAR values.<br><br><b>Role:</b> team leader of six, NASA Space Apps 2026<br><b>Stack:</b> scikit-learn, FastAPI, Expo, Docker<br><a href="https://pahar-prohori-204-136-10-51.sslip.io">Live demo</a> | <a href="https://github.com/reazulzishan/pahar-prohori">Code</a></td>
-</tr>
-<tr>
-<td valign="top" width="40%"><a href="https://nothighor-web.vercel.app"><img src="assets/shots/nothighor.webp" width="330" alt="Nothighor home page"></a></td>
-<td valign="top" width="60%"><b>Nothighor</b><br>A bilingual workspace for Bangladeshi law chambers: cases, hearings, documents and clients. Postgres row-level security keeps each chamber apart.<br><br><b>Role:</b> sole developer<br><b>Stack:</b> Next.js, TypeScript, Spring Boot, Supabase<br><a href="https://nothighor-web.vercel.app">Live site</a> | private code</td>
-</tr>
-<tr>
-<td valign="top" width="40%"><a href="https://sentinelai-bd.onrender.com"><img src="assets/shots/sentinelai.webp" width="330" alt="SentinelAI home page"></a></td>
-<td valign="top" width="60%"><b>SentinelAI</b><br>Tells a bank helpdesk if an SMS is a scam, and why. Warned on 70 of 72 scams in the held-out test, with 3.8% false alarms.<br><br><b>Role:</b> team leader; also built the models, evaluation, accounts and deployment<br><b>Stack:</b> Next.js, FastAPI, PostgreSQL, GitHub Actions<br><a href="https://sentinelai-bd.onrender.com">Live site</a> (wakes in about a minute) | <a href="https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0">Code</a></td>
-</tr>
-<tr>
-<td valign="top" width="40%"><a href="https://reazulzishan.github.io/TrainLeak/"><img src="assets/shots/trainleak.webp" width="330" alt="A TrainLeak report with three leaks found"></a></td>
-<td valign="top" width="60%"><b>TrainLeak</b><br>Finds data leakage in ML datasets and notebooks, with the code to fix it. Found 93 leaked messages in a public dataset where a manual check had found 81.<br><br><b>Role:</b> sole developer<br><b>Stack:</b> Python package, CLI, browser app, 39 tests in CI<br><a href="https://reazulzishan.github.io/TrainLeak/">Open the app</a> | <a href="https://github.com/reazulzishan/TrainLeak">Code</a></td>
-</tr>
-<tr>
-<td valign="top" width="40%"><a href="https://reazulzishan.github.io/paper-crawler/"><img src="assets/shots/paper-crawler.webp" width="330" alt="Paper Crawler reading Attention Is All You Need"></a></td>
-<td valign="top" width="60%"><b>Paper Crawler</b><br>Explains any arXiv paper in Bangla, section by section. Code, not the AI, checks each quote and number against the paper.<br><br><b>Role:</b> sole developer<br><b>Stack:</b> JavaScript, WebLLM, Chrome extension<br><a href="https://reazulzishan.github.io/paper-crawler/">Open the app</a> | <a href="https://github.com/reazulzishan/paper-crawler">Code</a></td>
-</tr>
-</table>
-
-## Model results
-
-<p align="center">
-<a href="https://github.com/reazulzishan/Lipi/blob/main/REPORT.md"><img src="assets/lipi.svg" width="412" alt="Lipi: character error rate 0.188, against 0.278 for Avro phonetic, on 6,523 unseen sentences"></a>
-<a href="https://github.com/reazulzishan/ScamGuard/blob/main/REPORT.md"><img src="assets/scamguard.svg" width="412" alt="ScamGuard, PR-AUC from lab to real messages: XLM-RoBERTa 0.999 to 0.854, Qwen2.5-3B 0.881 to 0.957"></a>
-</p>
-
-[Lipi](https://github.com/reazulzishan/Lipi) is a 5.6M-parameter Transformer I trained from scratch on a laptop to turn Banglish into Bangla script. [ScamGuard](https://github.com/reazulzishan/ScamGuard) is a study of why a model with a near-perfect lab score failed on real messages: it had learned that a link means a scam.
-
-## Research and recognition
+## Recognition and research
 
 - Team leader, Orbit2Slope, NASA Space Apps Challenge 2026
 - Finalist, AI Innovation Hackathon 2026, Daffodil International University and World AI Alliance
 - Cleared the Ideathon round, Needle Innovation Challenge 2026, with EcoThread
 - Researching how to compress vision transformers for brain MRI classification on small devices
 - Co-authoring a manuscript on energy-aware AI and edge computing for an Elsevier special issue
-
-**Languages:** Python, TypeScript, JavaScript, Java, C, SQL. **ML:** PyTorch, TensorFlow, scikit-learn, LightGBM, Hugging Face. **Product:** Next.js, FastAPI, Spring Boot, PostgreSQL, Docker, GitHub Actions.

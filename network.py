@@ -168,8 +168,8 @@ def place(nodes, pos):
 
 COL, ROW, HEAD, FOOT = 210, 72, 42, 34
 # Tiles are see-through, so there is no background to show a seam where two meet. Each theme needs its own colours.
-THEMES = {"light": {"bg": "#ffffff", "ink": "#1f2328", "grey": "#59636e", "live": "#d97706", "line": "#57697d"},
-          "dark": {"bg": "#0d1117", "ink": "#f0f6fc", "grey": "#9198a1", "live": "#ffb545", "line": "#8ba0b8"}}
+THEMES = {"light": {"bg": "#ffffff", "ink": "#1f2328", "grey": "#59636e", "live": "#1f6feb", "line": "#57697d"},
+          "dark": {"bg": "#0d1117", "ink": "#f0f6fc", "grey": "#9198a1", "live": "#5ba0ff", "line": "#8ba0b8"}}
 FONT = 'text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}'
 STILL = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
 
