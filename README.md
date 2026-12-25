@@ -27,7 +27,7 @@ Every dot is a project. **Click one to open it.** Amber dots are live products. 
 </tr>
 <tr>
 <td valign="top" width="40%"><a href="https://sentinelai-bd.onrender.com"><img src="assets/shots/sentinelai.webp" width="330" alt="SentinelAI home page"></a></td>
-<td valign="top" width="60%"><b>SentinelAI</b><br>Tells a bank helpdesk if an SMS is a scam, and why. Warned on 70 of 72 scams in the held-out test, with 3.8% false alarms.<br><br><b>Role:</b> models, evaluation, accounts and deployment, in a team<br><b>Stack:</b> Next.js, FastAPI, PostgreSQL, GitHub Actions<br><a href="https://sentinelai-bd.onrender.com">Live site</a> (wakes in about a minute) | <a href="https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0">Code</a></td>
+<td valign="top" width="60%"><b>SentinelAI</b><br>Tells a bank helpdesk if an SMS is a scam, and why. Warned on 70 of 72 scams in the held-out test, with 3.8% false alarms.<br><br><b>Role:</b> team leader; also built the models, evaluation, accounts and deployment<br><b>Stack:</b> Next.js, FastAPI, PostgreSQL, GitHub Actions<br><a href="https://sentinelai-bd.onrender.com">Live site</a> (wakes in about a minute) | <a href="https://github.com/reazulzishan/Gr.8-YSSE-Innovation_1.0">Code</a></td>
 </tr>
 <tr>
 <td valign="top" width="40%"><a href="https://reazulzishan.github.io/TrainLeak/"><img src="assets/shots/trainleak.webp" width="330" alt="A TrainLeak report with three leaks found"></a></td>
